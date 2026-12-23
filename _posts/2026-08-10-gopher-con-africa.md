@@ -22,12 +22,9 @@ Half of all attendees are early in their Go journey. Among those who answered,
 that's nearly three out of four. Tech conferences can feel like they're only
 for experts, which keeps many people from ever walking through the door. At
 GopherCon Africa, newcomers aren't on the sidelines. They're the majority, learning
-alongside experienced developers who can mentor them. Making beginners feel
-like they belong has been at the heart of Bridge Foundry since our first
-workshop.
+alongside experienced developers who can mentor them.
 
 <img src="{{ site.github.url }}/assets/gophercon_africa_2026_women_cropped.jpg" alt="About thirty women attendees of GopherCon Africa 2026 posing together on and in front of a stage, many waving or making peace signs" width="100%"/>
-
 
 <div class="clear-floats"></div>
 
