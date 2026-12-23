@@ -50,9 +50,6 @@ Africa shows that mission at work:
   tomorrow's teachers, mentors and organizers. With half the attendees early in
   their Go careers and new meetups starting across the continent, GopherCon
   Africa is building that next generation of community leaders.
-- **Self-organizing, everywhere.** Bridge Foundry's reach has always come from
-  volunteers organizing in their own cities. The spread of new Go meetups
-  across African countries is that distributed model in action.
 
 <div class="clear-floats"></div>
 
